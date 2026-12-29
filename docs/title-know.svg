@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 52" width="260" height="52" role="img" aria-label="Good to know">
+  <style>
+    text { font: 700 30px "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; letter-spacing: -.4px; fill: #1c3a52; }
+    rect { animation: open .7s cubic-bezier(.16,1,.3,1) .2s backwards; }
+    .two { --from: translate(-7px, 5px); } .three { --from: translate(4px, -7px); } .one { --from: translate(6px, 5px); }
+    @keyframes open { from { transform: var(--from); } }
+    @media (prefers-color-scheme: dark) { text { fill: #f1c3a4; } }
+    @media (prefers-reduced-motion: reduce) { rect { animation: none; } }
+  </style>
+  <rect class="one" x="2" y="11" width="18" height="13" rx="3" fill="#4c8ca0"/><rect class="two" x="23" y="13" width="13" height="11" rx="3" fill="#f0aa28"/><rect class="three" x="9" y="27" width="21" height="13" rx="3" fill="#e8744a"/>
+  <text x="50" y="36">Good to know</text>
+</svg>
