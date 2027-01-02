@@ -77,24 +77,37 @@ If you still have the older version called Mission Control, the installer closes
 | Put a desktop away | Right-click its preview and choose **Put away**. Its windows close, or keep running out of the way if closing would lose something. The desktop goes, and you can get it back later |
 | Open it again | The box button at the left end of the bar, or **Open again** in the tray menu |
 
-Each of the three can be switched off in the tray menu: **Notes on desktops**, **Show a dot where an app needs me**, and **Put desktops away and open them again**.
+Each of the three can be switched off in the settings, under **Desktops**.
 
-To use other keys, right-click the blue icon near the clock and choose **Change shortcuts**. You can pick your own, use the Mac ones (`Ctrl+Up` and `Ctrl+Down`), or give `Windows+Tab` back to Windows. The same menu has the other settings: **Show minimized windows**, **Put new windows side by side** (a window you open, or bring back from the taskbar, takes half the screen and the one you were using takes the other half; off by default), and a touchpad swipe that follows your fingers.
+### Settings
+
+Right-click the blue icon near the clock and choose **Settings**. Every change works straight away.
+
+<img src="docs/settings.png" alt="The settings window, with a list of pages on the left and switches on the right" width="640">
+
+| Page | What is there |
+| --- | --- |
+| General | Starting with Windows, animations, and opening your apps again after a restart |
+| Opening | The top-left corner, dragging a window to the top edge, and a touchpad swipe that follows your fingers |
+| Shortcuts | Your own keys, the Mac ones (`Ctrl+Up` and `Ctrl+Down`), and giving `Windows+Tab` back to Windows |
+| Overview | Window names, minimized windows, desktop previews and the grid |
+| Desktops | Where new windows open, putting them side by side (off by default), notes, the red dot, and putting desktops away |
+| About | Your version, updates, and the folder with your data |
 
 <h2><img src="docs/title-know.svg" alt="Good to know" height="44"></h2>
 
-- What you open stays on the desktop you are on, even if that app is already running on another one. You may see the other desktop for a moment. Some apps keep every document in one window (Acrobat does by default), and then that whole window comes to you. You can turn this off with **Open new windows on the desktop I'm on** in the tray menu.
+- What you open stays on the desktop you are on, even if that app is already running on another one. You may see the other desktop for a moment. Some apps keep every document in one window (Acrobat does by default), and then that whole window comes to you. You can turn this off with **Open new windows on the desktop I'm on** under **Desktops**.
 - After you restart the PC and sign in, Overdesk offers to open the apps you had, each on its own desktop. Click the message, or choose **Put my apps back as before the restart** in the tray menu later. Nothing opens unless you ask. It can bring back apps and files they were started with, but not always every tab or document. Apps running as administrator, folders and Settings are left out.
-- For this it keeps a list of your open apps, their window titles and files in `%LOCALAPPDATA%\Overdesk`. The list stays on your PC. Turn off **Remember my apps for after a restart** in the tray menu to stop this and delete the list.
+- For this it keeps a list of your open apps, their window titles and files in `%LOCALAPPDATA%\Overdesk`. The list stays on your PC. Turn off **Remember my apps for after a restart** under **General** to stop this and delete the list.
 - Putting a desktop away never forces a window to close. If an app asks whether to save, you answer it first. If you keep that window open, the desktop stays.
 - What can't be opened again as it was is not closed. Browser tabs, terminals, code editors, Claude, and apps with several windows keep running on a desktop called **Put away**, and move back when you open yours again. Documents, folders and apps with one window are closed and opened again. An app opens where it starts, not always at the page you were on.
 - The dot only works for apps that make their taskbar button flash. Some never do.
 - Notes, and the list of what you put away, are kept in that same folder and never leave your PC.
-- Once a day it asks the download page on GitHub what the newest version is. It sends nothing about you or your windows, and installs nothing until you press the button. Turn this off with **Tell me when there is a new version** in the tray menu.
-- Movements follow the animation setting in Windows. **Smooth animations** in the tray menu turns them on or off for Overdesk only.
-- Every window shows its name. If you prefer the Mac way, with the name only on the window you point at, turn off **Always show window names** in the tray menu.
-- Resting the pointer on a desktop preview shows that desktop on all your monitors, without leaving the one you are on. Turn it off with **Preview a desktop when I point at it** in the tray menu.
+- Once a day it asks the download page on GitHub what the newest version is. It sends nothing about you or your windows, and installs nothing until you press the button. Turn this off with **Tell me when there is a new version** under **About**.
+- Movements follow the animation setting in Windows. **Smooth animations** under **General** turns them on or off for Overdesk only.
+- Every window shows its name. If you prefer the Mac way, with the name only on the window you point at, turn off **Always show window names** under **Overview**.
+- Resting the pointer on a desktop preview shows that desktop on all your monitors, without leaving the one you are on. Turn it off with **Preview a desktop when I point at it** under **Overview**.
 - Windows switches desktops on all monitors together.
-- Overdesk takes the place of the Windows Task View, also when you open that with its taskbar button or a touchpad gesture. While a program running as administrator is in front, you may see the Windows version for a moment first. `Alt+Tab` stays as it is. Untick **Use Overdesk instead of Windows + Tab and Task View** under **Change shortcuts** to get the Windows version back.
+- Overdesk takes the place of the Windows Task View, also when you open that with its taskbar button or a touchpad gesture. While a program running as administrator is in front, you may see the Windows version for a moment first. `Alt+Tab` stays as it is. Turn off **Use Overdesk instead of Windows + Tab and Task View** under **Shortcuts** to get the Windows version back.
 - Adding, removing and reordering desktops, and moving windows between them, uses parts of Windows that Microsoft does not document. The app checks them at startup and turns those features off if they don't match. The rest keeps working.
 - This is an independent project, not made by or connected to Apple or Microsoft.
