@@ -87,10 +87,10 @@ Right-click the blue icon near the clock and choose **Settings**. Every change w
 
 | Page | What is there |
 | --- | --- |
-| General | Starting with Windows, animations, and opening your apps again after a restart |
+| General | Starting with Windows, animations, the glass effect, and opening your apps again after a restart |
 | Opening | The top-left corner, dragging a window to the top edge, and a touchpad swipe that follows your fingers |
 | Shortcuts | Your own keys, the Mac ones (`Ctrl+Up` and `Ctrl+Down`), and giving `Windows+Tab` back to Windows |
-| Overview | Window names, minimized windows, desktop previews and the grid |
+| Overview | Window names, minimized windows, window sizes, desktop previews and the grid |
 | Desktops | Where new windows open, putting them side by side (off by default), notes, the red dot, and putting desktops away |
 | About | Your version, updates, and the folder with your data |
 
@@ -105,8 +105,12 @@ Right-click the blue icon near the clock and choose **Settings**. Every change w
 - Notes, and the list of what you put away, are kept in that same folder and never leave your PC.
 - Once a day it asks the download page on GitHub what the newest version is. It sends nothing about you or your windows, and installs nothing until you press the button. Turn this off with **Tell me when there is a new version** under **About**.
 - Movements follow the animation setting in Windows. **Smooth animations** under **General** turns them on or off for Overdesk only.
+- The bar, window names, the search field and messages look like glass: they take on the colours behind them and turn light or dark with them. Turn off **Glass effect** under **General** for a plain look. It is also plain when **Transparency effects** are off in Windows, or with a contrast theme.
+- To draw that glass, Overdesk looks at what is on your screen behind it. That picture is only kept in memory while it is needed.
 - Every window shows its name. If you prefer the Mac way, with the name only on the window you point at, turn off **Always show window names** under **Overview**.
 - Resting the pointer on a desktop preview shows that desktop on all your monitors, without leaving the one you are on. Turn it off with **Preview a desktop when I point at it** under **Overview**.
+- Windows that have free space around them get larger, if that makes a clear difference. Turn off **Make windows larger when there is room** under **Overview** to shrink them all by the same amount, as on a Mac.
+- If a program such as Wallpaper Engine draws your wallpaper, you see a still picture of it, at most about half a minute old. That picture is only kept in memory.
 - Windows switches desktops on all monitors together.
 - Overdesk takes the place of the Windows Task View, also when you open that with its taskbar button or a touchpad gesture. While a program running as administrator is in front, you may see the Windows version for a moment first. `Alt+Tab` stays as it is. Turn off **Use Overdesk instead of Windows + Tab and Task View** under **Shortcuts** to get the Windows version back.
 - Adding, removing and reordering desktops, and moving windows between them, uses parts of Windows that Microsoft does not document. The app checks them at startup and turns those features off if they don't match. The rest keeps working.
